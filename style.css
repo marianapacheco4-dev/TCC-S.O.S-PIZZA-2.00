@@ -1,0 +1,100 @@
+body {
+    background-color: #3b0000;
+    text-align: center;
+    font-family: Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #ffd700;
+    font-size: 55px;
+    font-family: Georgia, serif;
+}
+
+h2 {
+    color: #ff4d6d;
+}
+
+p {
+    font-size: 24px;
+    color: white;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+ul {
+    color: white;
+    font-size: 20px;
+    display: inline-block;
+    text-align: left;
+}
+
+.carrossel img {
+    width: 500px;
+    height: 350px;
+    border-radius: 15px;
+    object-fit: cover;
+    box-shadow: 0 0 15px black;
+}
+
+button {
+    background-color: #ffd700;
+    color: #3b0000;
+    border: none;
+    padding: 15px 25px;
+    margin: 10px;
+    font-size: 18px;
+    border-radius: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: white;
+}
+
+.card {
+    background-color: rgba(255,255,255,0.1);
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.card h2 {
+    color: #ff4d6d;
+}
+
+.card p {
+    color: white;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* RESPONSIVIDADE PARA CELULAR */
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 38px;
+    }
+
+    p {
+        font-size: 18px;
+    }
+
+    .carrossel img {
+        width: 95%;
+        height: auto;
+    }
+
+    button {
+        width: 90%;
+        font-size: 18px;
+    }
+
+    ul {
+        font-size: 16px;
+    }
+}
